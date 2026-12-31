@@ -1,0 +1,8 @@
+# Versions used for the paper (Python 3.14, CPU only)
+torch==2.14.0
+nnunetv2==2.8.1
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.6
+nibabel==5.4.2
+matplotlib==3.11.2

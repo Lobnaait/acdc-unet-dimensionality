@@ -1,0 +1,21 @@
+# ACDC data, predictions and checkpoints are not part of the repository
+/training/
+/testing/
+/ACDC_pred/
+/runs/
+/bench/
+*.nii.gz
+*.nii
+*.pt
+*.pth
+__pycache__/
+*.pyc
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+paper_conference/paper.pdf

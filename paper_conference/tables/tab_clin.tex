@@ -1,0 +1,47 @@
+\begin{table}[!t]
+\centering
+\caption{Agreement of the clinical indices with the reference on the test set ($n=50$): Pearson $r$, bias (auto $-$ reference), 95\% limits of agreement (LoA, bias $\pm 1.96$\,SD) and mean absolute error (MAE). EF in percentage points. Myocardial mass $=1.05$\,g/mL $\times$ ED volume.}
+\label{tab:clin}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llcrcr@{}}
+\toprule
+Index & Model & $r$ & Bias & 95\% LoA & MAE \\
+\midrule
+\multirow{4}{*}{LV EDV (mL)} & 2D U-Net & 0.997 & $-$3.7 & [$-$13.7, 6.3] & 5.5 \\
+ & 2.5D U-Net & 0.997 & $-$3.7 & [$-$13.7, 6.2] & 5.4 \\
+ & nnU-Net 2D & 0.996 & $-$3.3 & [$-$15.2, 8.7] & 5.7 \\
+ & 3D U-Net & 0.985 & $-$1.4 & [$-$25.7, 23.0] & 9.9 \\
+\midrule
+\multirow{4}{*}{LV ESV (mL)} & 2D U-Net & 0.998 & $-$2.1 & [$-$12.5, 8.3] & 4.6 \\
+ & 2.5D U-Net & 0.998 & $-$1.7 & [$-$13.1, 9.7] & 4.9 \\
+ & nnU-Net 2D & 0.996 & $-$0.8 & [$-$16.0, 14.5] & 5.8 \\
+ & 3D U-Net & 0.981 & $+$13.2 & [$-$18.7, 45.1] & 16.0 \\
+\midrule
+\multirow{4}{*}{LV EF (\%)} & 2D U-Net & 0.990 & $+$0.1 & [$-$6.0, 6.1] & 2.0 \\
+ & 2.5D U-Net & 0.989 & $-$0.2 & [$-$6.6, 6.1] & 2.3 \\
+ & nnU-Net 2D & 0.983 & $-$1.2 & [$-$10.1, 7.7] & 3.4 \\
+ & 3D U-Net & 0.925 & $-$9.8 & [$-$27.4, 7.8] & 10.1 \\
+\midrule
+\multirow{4}{*}{RV EDV (mL)} & 2D U-Net & 0.987 & $-$5.2 & [$-$26.5, 16.0] & 8.5 \\
+ & 2.5D U-Net & 0.985 & $-$5.2 & [$-$28.5, 18.1] & 9.5 \\
+ & nnU-Net 2D & 0.968 & $-$13.0 & [$-$47.9, 21.9] & 15.8 \\
+ & 3D U-Net & 0.935 & $-$3.2 & [$-$51.5, 45.1] & 18.9 \\
+\midrule
+\multirow{4}{*}{RV ESV (mL)} & 2D U-Net & 0.963 & $-$3.7 & [$-$30.4, 22.9] & 9.7 \\
+ & 2.5D U-Net & 0.948 & $-$2.7 & [$-$34.9, 29.6] & 11.4 \\
+ & nnU-Net 2D & 0.912 & $-$8.2 & [$-$49.6, 33.3] & 15.7 \\
+ & 3D U-Net & 0.880 & $+$20.1 & [$-$30.6, 70.8] & 23.9 \\
+\midrule
+\multirow{4}{*}{RV EF (\%)} & 2D U-Net & 0.865 & $+$1.0 & [$-$12.8, 14.7] & 5.3 \\
+ & 2.5D U-Net & 0.833 & $+$0.6 & [$-$15.1, 16.3] & 6.2 \\
+ & nnU-Net 2D & 0.751 & $+$1.7 & [$-$19.4, 22.7] & 8.2 \\
+ & 3D U-Net & 0.736 & $-$12.2 & [$-$33.2, 8.7] & 13.2 \\
+\midrule
+\multirow{4}{*}{Myo.\ mass (g)} & 2D U-Net & 0.986 & $+$1.9 & [$-$15.2, 18.9] & 6.9 \\
+ & 2.5D U-Net & 0.984 & $+$3.4 & [$-$14.9, 21.7] & 7.7 \\
+ & nnU-Net 2D & 0.958 & $+$5.6 & [$-$24.0, 35.1] & 12.5 \\
+ & 3D U-Net & 0.924 & $+$15.1 & [$-$23.9, 54.1] & 21.2 \\
+\bottomrule
+\end{tabular}
+\end{table}
